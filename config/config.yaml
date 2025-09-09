@@ -1,0 +1,18 @@
+cameras:
+  - id: driveway
+    ip: 192.168.1.31
+    user: CHANGEME
+    pass: CHANGEME
+    channel: 0
+    sounds:
+      person:  "C:\\Alarm\\someonegate.mp3"
+      vehicle: "C:\\Alarm\\vehicle.mp3"
+      motion:  "C:\\Alarm\\someonegate.mp3"
+    notify:
+      person:  true
+      vehicle: true
+      motion:  false
+    cooldown:
+      person:  8
+      vehicle: 8
+      motion:  8
